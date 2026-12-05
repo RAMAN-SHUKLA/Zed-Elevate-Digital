@@ -133,7 +133,7 @@ h4, h5, h6 {
 }
 
 .navbar-brand img {
-  height: 64px;
+  height: 100px;
   width: auto;
   object-fit: contain;
   transition: transform var(--dur-short) var(--ease-out);
@@ -1088,7 +1088,7 @@ footer img {
 /* --- RESPONSIVE --- */
 @media (max-width: 768px) {
   .navbar-brand img {
-    height: 54px;
+    height: 60px;
   }
 
   .hero {
