@@ -129,12 +129,16 @@ h4, h5, h6 {
 .navbar-brand {
   display: flex;
   align-items: center;
+  height: 68px;
+  overflow: hidden;
   padding-block: 0;
 }
 
 .navbar-brand img {
-  height: 100px;
+  height: 160px;
   width: auto;
+  max-width: none;
+  flex-shrink: 0;
   object-fit: contain;
   transition: transform var(--dur-short) var(--ease-out);
 }
@@ -1087,8 +1091,12 @@ footer img {
 
 /* --- RESPONSIVE --- */
 @media (max-width: 768px) {
+  .navbar-brand {
+    height: 54px;
+  }
+
   .navbar-brand img {
-    height: 60px;
+    height: 125px;
   }
 
   .hero {
