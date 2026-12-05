@@ -25,10 +25,10 @@ export default function AboutPage() {
       <section className="section-padding">
         <div className="container">
           <div className="row g-5 align-items-center">
-            <div className="col-lg-6" data-aos="fade-right">
+            <div className="col-lg-6" data-aos="fade-up">
               <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800" className="img-fluid rounded-4 border border-info" alt="Team Work" />
             </div>
-            <div className="col-lg-6" data-aos="fade-left">
+            <div className="col-lg-6" data-aos="fade-up" data-aos-delay="100">
               <h2 className="neon-text mb-4">A local team with a national mindset.</h2>
               <p className="fs-5 mb-4">Zed Elevate Digital was born right here in Kanpur. We know the lanes of Kidwai Nagar, the leather belt of Jajmau, the coaching hubs near IIT — and we know what their customers search for online. That local intelligence is our superpower.</p>
               <p className="fs-5 mb-4">We're a tight team of SEO nerds, ad experts, designers, and content writers who genuinely care about making your business grow. We don't just send you a monthly PDF and disappear — we're invested in your success like it's our own.</p>

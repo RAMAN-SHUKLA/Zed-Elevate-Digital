@@ -36,6 +36,12 @@
 }
 
 /* --- BASE & TYPOGRAPHY --- */
+html,
+body {
+  overflow-x: clip;
+  max-width: 100%;
+}
+
 body {
   background-color: var(--color-paper);
   color: var(--color-ink);
@@ -73,6 +79,13 @@ h4, h5, h6 {
 .hero .lead,
 .hero p {
   margin-inline: auto;
+}
+
+section,
+header,
+footer,
+.section-padding {
+  overflow-x: clip;
 }
 
 .section-padding {
@@ -1090,6 +1103,12 @@ footer img {
 }
 
 /* --- RESPONSIVE --- */
+@media (max-width: 576px) {
+  .row.g-5 {
+    --bs-gutter-x: 1.5rem;
+  }
+}
+
 @media (max-width: 768px) {
   .navbar-brand {
     height: 54px;

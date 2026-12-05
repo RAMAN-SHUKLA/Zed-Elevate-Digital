@@ -1,0 +1,101 @@
+/*
+ * From Uiverse.io by jeremyssocial - https://uiverse.io/jeremyssocial/ugly-bullfrog-62
+ * MIT License, Copyright (c) jeremyssocial (nr.bln)
+ */
+
+@keyframes blinkCursor {
+  50% {
+    border-right-color: transparent;
+  }
+}
+
+@keyframes typeAndDelete {
+  0%,
+  10% {
+    width: 0;
+  }
+  45%,
+  55% {
+    width: 6.2em;
+  }
+  90%,
+  100% {
+    width: 0;
+  }
+}
+
+.terminalLoader {
+  border: 1px solid var(--color-rule-2);
+  background-color: var(--color-paper-2);
+  color: var(--color-accent);
+  font-family: var(--font-outlier, "Courier New", Courier, monospace);
+  font-size: 1rem;
+  padding: 1.75em 1.25em 1.25em;
+  width: 13em;
+  box-shadow: var(--shadow-card);
+  border-radius: var(--radius-card, 10px);
+  position: relative;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+.terminalHeader {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1.75em;
+  background-color: var(--color-paper-3);
+  border-bottom: 1px solid var(--color-rule);
+  border-top-left-radius: var(--radius-card, 10px);
+  border-top-right-radius: var(--radius-card, 10px);
+  padding: 0 0.6em;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.terminalControls {
+  display: flex;
+  align-items: center;
+  gap: 0.35em;
+}
+
+.control {
+  display: inline-block;
+  width: 0.55em;
+  height: 0.55em;
+  border-radius: 50%;
+  background-color: var(--color-rule-2);
+}
+
+.close {
+  background-color: var(--color-error, #e33);
+}
+
+.minimize {
+  background-color: var(--color-accent);
+  opacity: 0.75;
+}
+
+.maximize {
+  background-color: var(--color-live, #0b0);
+}
+
+.terminalTitle {
+  font-size: 0.75em;
+  line-height: 1.5em;
+  color: var(--color-ink-2);
+}
+
+.text {
+  display: inline-block;
+  white-space: nowrap;
+  overflow: hidden;
+  border-right: 0.2em solid var(--color-accent);
+  animation:
+    typeAndDelete 4s steps(11) infinite,
+    blinkCursor 0.5s step-end infinite alternate;
+  margin-top: 1.25em;
+}

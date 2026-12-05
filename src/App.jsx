@@ -1,14 +1,15 @@
 import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom';
-import { useEffect } from 'react';
+import { useEffect, lazy, Suspense } from 'react';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
 import ScrollProgressBar from './components/ScrollProgressBar';
+import TerminalLoader from './components/TerminalLoader';
 
 import HomePage from './pages/HomePage';
-import AboutPage from './pages/AboutPage';
-import BlogPage from './pages/BlogPage';
-import ProjectsPage from './pages/ProjectsPage';
-import PricingPage from './pages/PricingPage';
+const AboutPage = lazy(() => import('./pages/AboutPage'));
+const BlogPage = lazy(() => import('./pages/BlogPage'));
+const ProjectsPage = lazy(() => import('./pages/ProjectsPage'));
+const PricingPage = lazy(() => import('./pages/PricingPage'));
 
 import SocialMediaPage from './pages/services/SocialMediaPage';
 import DesigningPage from './pages/services/DesigningPage';
@@ -55,6 +56,13 @@ function Layout() {
       <ScrollToTop />
       <Navbar />
       <ScrollProgressBar />
+      <Suspense
+        fallback={
+          <div className="d-flex justify-content-center align-items-center" style={{ minHeight: '60dvh' }}>
+            <TerminalLoader title="Zed Elevate" text="Loading..." />
+          </div>
+        }
+      >
       <Routes>
         <Route path="/" element={<HomePage />} />
         <Route path="/about" element={<AboutPage />} />
@@ -107,6 +115,7 @@ function Layout() {
           </div>
         } />
       </Routes>
+      </Suspense>
       <Footer />
     </>
   );

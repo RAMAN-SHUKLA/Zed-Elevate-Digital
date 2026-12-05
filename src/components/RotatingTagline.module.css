@@ -1,0 +1,134 @@
+/*
+ * From Uiverse.io by kennyotsu - https://uiverse.io/kennyotsu/fresh-lizard-20
+ * MIT License, Copyright (c) kennyotsu (kotsu)
+ */
+
+.card {
+  --bg-color: var(--color-paper-2, #111);
+  background-color: var(--bg-color);
+  border: var(--rule-hair, 1px) solid var(--color-rule, rgba(255, 255, 255, 0.1));
+  padding: 0.75rem 1.75rem;
+  border-radius: 1.25rem;
+  display: inline-block;
+  max-width: 100%;
+  margin-bottom: 1.5rem;
+}
+
+.loader {
+  color: var(--color-ink, #fff);
+  font-family: var(--font-display, Georgia, serif);
+  font-weight: 400;
+  font-size: clamp(1.5rem, 3.6vw + 0.5rem, 3.5rem);
+  line-height: 1.25;
+  max-width: none;
+  margin: 0;
+  padding: 4px 6px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0 0.28em;
+  border-radius: 8px;
+}
+
+.prefix {
+  margin: 0;
+  white-space: nowrap;
+}
+
+.words {
+  overflow: hidden;
+  position: relative;
+  height: 1.25em;
+  flex: 0 0 auto;
+  text-align: left;
+}
+
+.words::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    var(--bg-color) 6%,
+    transparent 28%,
+    transparent 72%,
+    var(--bg-color) 94%
+  );
+  z-index: 20;
+  pointer-events: none;
+}
+
+.word {
+  display: block;
+  height: 1.25em;
+  line-height: 1.25em;
+  color: var(--color-accent, #956afa);
+  white-space: nowrap;
+  animation: spin_4991 5s infinite;
+}
+
+@keyframes spin_4991 {
+  10% {
+    transform: translateY(-102%);
+  }
+
+  25% {
+    transform: translateY(-100%);
+  }
+
+  35% {
+    transform: translateY(-202%);
+  }
+
+  50% {
+    transform: translateY(-200%);
+  }
+
+  60% {
+    transform: translateY(-302%);
+  }
+
+  75% {
+    transform: translateY(-300%);
+  }
+
+  85% {
+    transform: translateY(-402%);
+  }
+
+  100% {
+    transform: translateY(-400%);
+  }
+}
+
+@media (max-width: 768px) {
+  .card {
+    padding: 0.65rem 1.25rem;
+  }
+
+  .loader {
+    font-size: clamp(1.35rem, 4.5vw, 2.25rem);
+  }
+}
+
+@media (max-width: 576px) {
+  .card {
+    width: 100%;
+    padding: 0.65rem 1rem;
+  }
+
+  .loader {
+    font-size: clamp(1.3rem, 5.2vw, 1.65rem);
+    flex-direction: column;
+    gap: 0.1em;
+  }
+
+  .prefix {
+    white-space: normal;
+    text-align: center;
+  }
+
+  .words {
+    text-align: center;
+  }
+}
