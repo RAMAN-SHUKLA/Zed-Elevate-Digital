@@ -125,11 +125,13 @@ footer,
   background-color: var(--color-paper-2) !important;
 }
 
-/* --- NAVBAR --- */
+/* --- NAVBAR (macOS Vibrancy Bar) --- */
 .navbar {
-  background: color-mix(in oklab, var(--color-paper) 88%, transparent);
-  backdrop-filter: blur(12px);
+  background: color-mix(in oklab, var(--color-paper) 74%, transparent);
+  backdrop-filter: blur(24px) saturate(180%);
+  -webkit-backdrop-filter: blur(24px) saturate(180%);
   border-bottom: var(--rule-hair) solid var(--color-rule);
+  box-shadow: inset 0 -1px 0 oklch(100% 0 0 / 0.04);
   padding-block: var(--space-xs);
   transition: background-color var(--dur-short) var(--ease-out), border-color var(--dur-short) var(--ease-out);
 }
@@ -280,6 +282,7 @@ footer,
   border: var(--rule-hair) solid var(--color-accent);
   color: var(--color-accent-ink);
   background: var(--color-accent);
+  box-shadow: inset 0 1px 0 oklch(100% 0 0 / 0.35), 0 8px 20px -6px color-mix(in oklab, var(--color-accent) 45%, transparent);
   padding: 12px 28px;
   min-height: 44px;
   font-family: var(--font-body);
@@ -339,18 +342,22 @@ footer,
   cursor: not-allowed;
 }
 
-/* --- CARDS & WELLS --- */
+/* --- CARDS & WELLS (macOS Frosted Surfaces) --- */
 .glass-card {
-  background: var(--color-paper-2);
+  background: color-mix(in oklab, var(--color-paper-2) 82%, transparent);
+  backdrop-filter: blur(20px) saturate(150%);
+  -webkit-backdrop-filter: blur(20px) saturate(150%);
   border: var(--rule-hair) solid var(--color-rule);
   border-radius: var(--radius-card);
   padding: var(--space-lg);
   color: var(--color-ink);
-  transition: border-color var(--dur-short) var(--ease-out), background-color var(--dur-short) var(--ease-out);
+  box-shadow: var(--shadow-card);
+  transition: border-color var(--dur-short) var(--ease-out), background-color var(--dur-short) var(--ease-out), transform var(--dur-short) var(--ease-out);
 }
 
 .glass-card:hover {
   border-color: var(--color-rule-2);
+  transform: translateY(-2px);
 }
 
 .glass-card h1,
@@ -583,7 +590,9 @@ footer,
 }
 
 .pricing-card {
-  background: var(--color-paper-2);
+  background: color-mix(in oklab, var(--color-paper-2) 84%, transparent);
+  backdrop-filter: blur(20px) saturate(150%);
+  -webkit-backdrop-filter: blur(20px) saturate(150%);
   border: var(--rule-hair) solid var(--color-rule);
   border-radius: var(--radius-card);
   padding: var(--space-xl) var(--space-lg);
@@ -591,11 +600,13 @@ footer,
   position: relative;
   display: flex;
   flex-direction: column;
-  transition: border-color var(--dur-short) var(--ease-out);
+  box-shadow: var(--shadow-card);
+  transition: border-color var(--dur-short) var(--ease-out), transform var(--dur-short) var(--ease-out);
 }
 
 .pricing-card:hover {
   border-color: var(--color-rule-2);
+  transform: translateY(-2px);
 }
 
 .pricing-card.popular {
@@ -762,14 +773,17 @@ footer,
 .testimonial-card {
   width: min(380px, 85vw);
   flex-shrink: 0;
-  background: var(--color-paper-2);
+  background: color-mix(in oklab, var(--color-paper-2) 84%, transparent);
+  backdrop-filter: blur(18px) saturate(150%);
+  -webkit-backdrop-filter: blur(18px) saturate(150%);
   border: var(--rule-hair) solid var(--color-rule);
   border-radius: var(--radius-card);
   padding: var(--space-lg);
   display: flex;
   flex-direction: column;
   gap: var(--space-md);
-  transition: border-color var(--dur-short) var(--ease-out);
+  box-shadow: var(--shadow-card);
+  transition: border-color var(--dur-short) var(--ease-out), transform var(--dur-short) var(--ease-out);
 }
 
 .testimonial-card:hover {

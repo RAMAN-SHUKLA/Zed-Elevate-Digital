@@ -4,6 +4,7 @@ import Navbar from './components/Navbar';
 import Footer from './components/Footer';
 import ScrollProgressBar from './components/ScrollProgressBar';
 import TerminalLoader from './components/TerminalLoader';
+import WhatsAppButton from './components/WhatsAppButton';
 
 import HomePage from './pages/HomePage';
 const AboutPage = lazy(() => import('./pages/AboutPage'));
@@ -116,6 +117,7 @@ function Layout() {
         } />
       </Routes>
       </Suspense>
+      <WhatsAppButton />
       <Footer />
     </>
   );

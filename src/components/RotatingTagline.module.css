@@ -5,8 +5,11 @@
 
 .card {
   --bg-color: var(--color-paper-2, #111);
-  background-color: var(--bg-color);
-  border: var(--rule-hair, 1px) solid var(--color-rule, rgba(255, 255, 255, 0.1));
+  background-color: color-mix(in oklab, var(--bg-color) 82%, transparent);
+  backdrop-filter: blur(20px) saturate(160%);
+  -webkit-backdrop-filter: blur(20px) saturate(160%);
+  border: var(--rule-hair, 1px) solid var(--color-rule, rgba(255, 255, 255, 0.12));
+  box-shadow: var(--shadow-card);
   padding: 0.75rem 1.75rem;
   border-radius: 1.25rem;
   display: inline-block;
