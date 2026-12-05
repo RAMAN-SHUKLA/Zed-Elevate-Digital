@@ -41,8 +41,8 @@ export default function BlogPage() {
                   </div>
                   <div className="col-lg-6">
                     <div className="mb-3">
-                      <span className="badge bg-info text-dark">FEATURED</span>{' '}
-                      <span className="badge" style={{ background: 'rgba(0,243,255,0.15)', color: '#00f3ff', border: '1px solid rgba(0,243,255,0.3)' }}>LOCAL SEO</span>{' '}
+                      <span className="badge bg-info text-dark">Featured</span>{' '}
+                      <span className="badge" style={{ background: 'var(--color-paper-3)', color: 'var(--color-accent)', border: '1px solid var(--color-rule-2)' }}>Local SEO</span>{' '}
                       <span className="small opacity-50 ms-2">May 12, 2026</span>
                     </div>
                     <h3 className="fw-bold mb-3">Why Kanpur Businesses Are Still Invisible on Google — And How to Fix It in 30 Days</h3>
@@ -52,7 +52,7 @@ export default function BlogPage() {
                         <span key={i} className="badge" style={{ background: 'rgba(255,255,255,0.06)', border: '1px solid rgba(255,255,255,0.12)', fontSize: '0.75rem' }}>{tag}</span>
                       ))}
                     </div>
-                    <Link to="/blog/kanpur-invisible-google" className="btn-neon" style={{ fontSize: '0.85rem' }}>READ FULL ARTICLE →</Link>
+                    <Link to="/blog/kanpur-invisible-google" className="btn-neon" style={{ fontSize: '0.85rem' }}>Read Full Article</Link>
                   </div>
                 </div>
               </div>
@@ -68,7 +68,7 @@ export default function BlogPage() {
                   </div>
                   <h4>{p.title}</h4>
                   <p className="small opacity-75 mb-4">{p.desc}</p>
-                  <Link to={p.link} className="neon-text text-decoration-none fw-bold">Read Full Article →</Link>
+                  <Link to={p.link} className="neon-text text-decoration-none fw-bold">Read Full Article</Link>
                 </div>
               </div>
             ))}

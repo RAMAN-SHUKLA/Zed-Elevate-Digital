@@ -75,7 +75,7 @@ export default function AboutPage() {
               { title: 'Built for U.P. businesses', desc: "We know what Kanpur's customers search, click, and buy. That local edge makes our campaigns sharper than any Delhi agency parachuted in." },
             ].map((v, i) => (
               <div className="col-lg-3 col-md-6" key={i} data-aos="fade-up" data-aos-delay={i * 100}>
-                <div className="glass-card h-100" style={{ borderLeft: '4px solid #00f3ff' }}>
+                <div className="glass-card h-100">
                   <h4 className="neon-text">{v.title}</h4>
                   <p className="small opacity-75 mb-0">{v.desc}</p>
                 </div>
@@ -89,7 +89,6 @@ export default function AboutPage() {
       <section className="section-padding">
         <div className="container">
           <div className="text-center mb-5" data-aos="fade-up">
-            <span className="badge bg-info text-dark mb-3">INDUSTRIES WE KNOW WELL</span>
             <h2 className="display-4 fw-bold">We've been around the <span className="neon-text">Kanpur block.</span></h2>
             <p className="opacity-50 fs-5">From leather exporters to coaching institutes — here's where we have deep expertise.</p>
           </div>
@@ -104,7 +103,7 @@ export default function AboutPage() {
             ].map((ind, i) => (
               <div className="col-lg-4 col-md-6" key={i} data-aos="fade-up" data-aos-delay={(i % 3) * 100}>
                 <div className="glass-card">
-                  <h4><i className={`bi ${ind.icon} text-info me-2`}></i> {ind.title}</h4>
+                  <h4><span className={`bi ${ind.icon} text-info me-2`} aria-hidden="true"></span> {ind.title}</h4>
                   <p className="small opacity-75 mb-0">{ind.desc}</p>
                 </div>
               </div>

@@ -77,22 +77,21 @@ export default function SubServicePage({ title, heroTitle, heroDesc, image, feat
 
       <style>{`
         .instagro-theme { 
-          --neon-blue: #00f3ff;
-          --card-bg: rgba(255, 255, 255, 0.03);
-          --glass-border: rgba(0, 243, 255, 0.15);
+          --neon-blue: var(--color-accent);
+          --card-bg: var(--color-paper-2);
+          --glass-border: var(--color-rule);
         }
         .detail-hero { padding: 80px 0; }
         .img-wrapper-mst {
-            border-radius: 25px;
+            border-radius: var(--radius-card);
             overflow: hidden;
-            border: 2px solid var(--neon-blue);
-            box-shadow: 0 0 40px rgba(0, 243, 255, 0.1);
+            border: 1px solid var(--color-rule-2);
         }
         .img-wrapper-mst img {
             width: 100%; height: 480px; object-fit: cover; display: block;
         }
         .btn-neon-main { 
-            border: none; background: var(--neon-blue); color: #000;
+            border: none; background: var(--color-accent); color: var(--color-accent-ink);
             padding: 16px 45px; font-weight: 800; border-radius: 10px; 
             transition: 0.4s; text-decoration: none; 
             display: inline-flex; align-items: center; justify-content: center;

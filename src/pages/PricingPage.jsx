@@ -11,9 +11,8 @@ export default function PricingPage() {
   return (
     <div className="pt-5">
       {/* Pricing Header */}
-      <section className="section-padding text-center mt-5" style={{ background: 'linear-gradient(135deg, rgba(0,243,255,0.1), rgba(0,80,255,0.1))' }}>
+      <section className="section-padding text-center mt-5" style={{ background: 'var(--color-paper-2)', borderBottom: '1px solid var(--color-rule)' }}>
         <div className="container" data-aos="fade-up">
-          <span className="badge bg-info text-dark mb-3">PRICING PLANS</span>
           <h1 className="display-3 fw-bold mb-4">Invest in Your <span className="neon-text">Growth</span></h1>
           <p className="lead opacity-75 mx-auto" style={{ maxWidth: '800px' }}>
             Transparent, results-driven pricing for businesses that are ready to dominate their market. No hidden fees, no lock-in contracts.
@@ -90,7 +89,7 @@ export default function PricingPage() {
               { title: 'Transparent Reporting', desc: 'Every rupee spent is tracked and reported. You\'ll see exactly how your investment is performing.' }
             ].map((item, i) => (
               <div className="col-md-6" key={i} data-aos="fade-up" data-aos-delay={i * 100}>
-                <div className="glass-card h-100" style={{ borderLeft: '4px solid #00f3ff' }}>
+                <div className="glass-card h-100">
                   <h4 className="neon-text">{item.title}</h4>
                   <p className="opacity-75 mb-0">{item.desc}</p>
                 </div>
@@ -101,7 +100,7 @@ export default function PricingPage() {
       </section>
 
       {/* CTA Section */}
-      <section className="section-padding" style={{ borderTop: '1px solid rgba(0,243,255,0.1)' }}>
+      <section className="section-padding" style={{ borderTop: '1px solid var(--color-rule)' }}>
         <div className="container text-center" data-aos="zoom-in">
           <h2 className="display-4 fw-bold mb-4">Not Sure Which Plan is <span className="neon-text">Right for You?</span></h2>
           <p className="fs-5 opacity-75 mb-5 mx-auto" style={{ maxWidth: '700px' }}>Book a free strategy call and we'll help you identify the best growth path for your specific business goals.</p>

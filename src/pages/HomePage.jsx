@@ -16,9 +16,9 @@ export default function HomePage() {
       {/* Hero */}
       <section id="home" className="hero">
         <div className="container" data-aos="zoom-in">
-          <h1 className="display-3 fw-bold mb-4">Grow Faster, Rank Higher<br /><span className="neon-text">Convert Better.</span></h1>
-          <p className="lead mb-5 opacity-75 mx-auto" style={{ maxWidth: '800px' }}>
-            At Zed Elevate Digital, we help businesses in Kanpur and across India dominate search rankings, attract quality leads, and turn digital traffic into real revenue. From laser-focused SEO to high-converting ad campaigns — we build strategies that actually work.
+          <h1 className="display-3 fw-bold mb-4">Digital Growth,<br /><span className="neon-text">Built to Convert.</span></h1>
+          <p className="lead mb-5 opacity-75 mx-auto">
+            SEO, paid media, and high-converting websites engineered in Kanpur to bring your business qualified leads and measurable revenue.
           </p>
 
           <div className="d-flex flex-wrap justify-content-center gap-4 mb-5">
@@ -57,7 +57,6 @@ export default function HomePage() {
         <div className="container" data-aos="fade-up">
           <div className="row align-items-center g-5">
             <div className="col-lg-6">
-              <span className="badge bg-info text-dark mb-3">ABOUT ZED ELEVATE DIGITAL</span>
               <h2 className="neon-text display-5 fw-bold mb-4">We're Not an Agency.<br />We're Your Growth Partner.</h2>
               <p className="fs-5 opacity-75 mb-3">Zed Elevate Digital was born from a simple belief: every great business deserves to be found online.</p>
               <p className="opacity-75 mb-3">Founded and rooted in Kanpur, we combine hyper-local market intelligence with world-class digital strategies to help brands of every size dominate their space online. We've seen too many great businesses stay invisible — not because their product isn't exceptional, but because their digital presence doesn't do them justice. That's where we come in.</p>
@@ -97,7 +96,6 @@ export default function HomePage() {
       <section id="services" className="section-padding bg-black">
         <div className="container">
           <div className="text-center mb-5">
-            <span className="badge bg-info text-dark mb-3">WHAT WE DO</span>
             <h2 className="neon-text display-4 fw-bold">Everything You Need to Win Online</h2>
             <p className="opacity-50 fs-5 mx-auto" style={{ maxWidth: '700px' }}>From building your search presence from the ground up to running campaigns that deliver leads overnight.</p>
           </div>
@@ -175,7 +173,6 @@ export default function HomePage() {
       <section id="testimonials" className="section-padding">
         <div className="container">
           <div className="text-center mb-5" data-aos="fade-up">
-            <span className="badge bg-info text-dark mb-3">CLIENT RESULTS</span>
             <h2 className="display-4 fw-bold">Real Businesses. <span className="neon-text">Real Results.</span></h2>
             <p className="text-white-50 mx-auto" style={{ maxWidth: '600px' }}>Don't take our word for it. Here's what our clients say after partnering with Zed Elevate Digital.</p>
           </div>
@@ -183,13 +180,13 @@ export default function HomePage() {
           <div className="testimonials-wrapper">
             <div className="testimonials-track">
               {[
-                { initials: 'RV', name: 'Dr. Rajesh Verma', role: 'Multi-Specialty Clinic, Kanpur', text: 'Before Zed Elevate, our clinic was invisible on Google. Within 4 months, we were ranking for our most important keywords and our new patient enquiries tripled. The team genuinely cares about your growth, not just your retainer.', bg: 'linear-gradient(135deg, #00f3ff, #0080ff)', color: '#000' },
-                { initials: 'PS', name: 'Priya Sharma', role: 'Founder, Clothing Brand, Kanpur', text: 'Our e-commerce sales increased by 180% in 6 months after Zed Elevate took over our Google Ads and SEO. What I love most is the complete transparency — I know exactly what\'s happening with my budget at all times.', bg: 'linear-gradient(135deg, #ff00f3, #8000ff)', color: '#fff' },
-                { initials: 'AK', name: 'Amit Khanna', role: 'Director, Real Estate Agency, Kanpur', text: 'We tried three agencies before Zed Elevate. None of them gave us the local SEO results we needed. Within 60 days, we were in the Google Map Pack for \'real estate Kanpur\'. Our enquiries haven\'t stopped since.', bg: 'linear-gradient(135deg, #00ff80, #0080ff)', color: '#000' },
+                { initials: 'RV', name: 'Dr. Rajesh Verma', role: 'Multi-Specialty Clinic, Kanpur', text: 'Before Zed Elevate, our clinic was invisible on Google. Within 4 months, we were ranking for our most important keywords and our new patient enquiries tripled. The team genuinely cares about your growth, not just your retainer.', bg: 'var(--color-paper-3)', color: 'var(--color-accent)' },
+                { initials: 'PS', name: 'Priya Sharma', role: 'Founder, Clothing Brand, Kanpur', text: 'Our e-commerce sales increased by 180% in 6 months after Zed Elevate took over our Google Ads and SEO. What I love most is the complete transparency — I know exactly what\'s happening with my budget at all times.', bg: 'var(--color-paper-3)', color: 'var(--color-accent)' },
+                { initials: 'AK', name: 'Amit Khanna', role: 'Director, Real Estate Agency, Kanpur', text: 'We tried three agencies before Zed Elevate. None of them gave us the local SEO results we needed. Within 60 days, we were in the Google Map Pack for \'real estate Kanpur\'. Our enquiries haven\'t stopped since.', bg: 'var(--color-paper-3)', color: 'var(--color-accent)' },
               ].concat([
-                { initials: 'RV', name: 'Dr. Rajesh Verma', role: 'Multi-Specialty Clinic, Kanpur', text: 'Before Zed Elevate, our clinic was invisible on Google. Within 4 months, we were ranking for our most important keywords and our new patient enquiries tripled. The team genuinely cares about your growth, not just your retainer.', bg: 'linear-gradient(135deg, #00f3ff, #0080ff)', color: '#000' },
-                { initials: 'PS', name: 'Priya Sharma', role: 'Founder, Clothing Brand, Kanpur', text: 'Our e-commerce sales increased by 180% in 6 months after Zed Elevate took over our Google Ads and SEO. What I love most is the complete transparency — I know exactly what\'s happening with my budget at all times.', bg: 'linear-gradient(135deg, #ff00f3, #8000ff)', color: '#fff' },
-                { initials: 'AK', name: 'Amit Khanna', role: 'Director, Real Estate Agency, Kanpur', text: 'We tried three agencies before Zed Elevate. None of them gave us the local SEO results we needed. Within 60 days, we were in the Google Map Pack for \'real estate Kanpur\'. Our enquiries haven\'t stopped since.', bg: 'linear-gradient(135deg, #00ff80, #0080ff)', color: '#000' },
+                { initials: 'RV', name: 'Dr. Rajesh Verma', role: 'Multi-Specialty Clinic, Kanpur', text: 'Before Zed Elevate, our clinic was invisible on Google. Within 4 months, we were ranking for our most important keywords and our new patient enquiries tripled. The team genuinely cares about your growth, not just your retainer.', bg: 'var(--color-paper-3)', color: 'var(--color-accent)' },
+                { initials: 'PS', name: 'Priya Sharma', role: 'Founder, Clothing Brand, Kanpur', text: 'Our e-commerce sales increased by 180% in 6 months after Zed Elevate took over our Google Ads and SEO. What I love most is the complete transparency — I know exactly what\'s happening with my budget at all times.', bg: 'var(--color-paper-3)', color: 'var(--color-accent)' },
+                { initials: 'AK', name: 'Amit Khanna', role: 'Director, Real Estate Agency, Kanpur', text: 'We tried three agencies before Zed Elevate. None of them gave us the local SEO results we needed. Within 60 days, we were in the Google Map Pack for \'real estate Kanpur\'. Our enquiries haven\'t stopped since.', bg: 'var(--color-paper-3)', color: 'var(--color-accent)' },
               ]).map((t, i) => (
                 <div className="testimonial-card" key={i}>
                   <i className="bi bi-quote quote-icon"></i>
@@ -215,7 +212,6 @@ export default function HomePage() {
       <section className="section-padding bg-black bg-opacity-25">
         <div className="container">
           <div className="text-center mb-5" data-aos="fade-up">
-            <span className="badge bg-info text-dark mb-3">WHY ZED ELEVATE</span>
             <h2 className="display-4 fw-bold">Kanpur Has Many Agencies.<br /><span className="neon-text">Here's Why Businesses Choose Us.</span></h2>
           </div>
           <div className="row g-4">
@@ -228,7 +224,7 @@ export default function HomePage() {
               { title: 'No Lock-In Contracts', desc: 'We don\'t trap you in long-term agreements. We earn your business every single month through performance, trust, and results. Simple as that.' },
             ].map((item, i) => (
               <div className="col-md-6" key={i} data-aos="fade-up" data-aos-delay={(i % 2) * 100}>
-                <div className="glass-card h-100" style={{ borderLeft: '4px solid #00f3ff' }}>
+                <div className="glass-card h-100">
                   <h4 className="neon-text">{item.title}</h4>
                   <p className="opacity-75 mb-0">{item.desc}</p>
                 </div>
@@ -243,7 +239,6 @@ export default function HomePage() {
         <div className="pricing-bg-hero"></div>
         <div className="container">
           <div className="text-center mb-5" data-aos="fade-up">
-            <span className="badge bg-info text-dark mb-3">TRANSPARENT PRICING</span>
             <h2 className="display-4 fw-bold">Plans Tailored for <span className="neon-text">Growth</span></h2>
             <p className="text-white-50 mx-auto" style={{ maxWidth: '600px' }}>Choose the perfect plan to elevate your digital presence and start dominating your market.</p>
           </div>
@@ -313,7 +308,7 @@ export default function HomePage() {
             ].map((step, i) => (
               <div className="col-lg-3 col-md-6" key={i} data-aos="fade-up" data-aos-delay={i * 100}>
                 <div className="glass-card h-100 text-center">
-                  <div className="display-1 fw-bold opacity-25 mb-3" style={{ color: 'transparent', WebkitTextStroke: '1px #00f3ff' }}>{step.num}</div>
+                  <div className="display-1 fw-bold opacity-50 mb-3 num" style={{ color: 'var(--color-accent)' }}>{step.num}</div>
                   <h4 className="neon-text">{step.title}</h4>
                   <p className="small opacity-75 mb-0">{step.desc}</p>
                 </div>
@@ -328,7 +323,6 @@ export default function HomePage() {
         <div className="container">
           <div className="row align-items-start g-5">
             <div className="col-lg-5" data-aos="fade-right">
-              <span className="badge bg-info text-dark mb-3">FAQ</span>
               <h2 className="display-4 fw-bold mb-4">Common <span className="neon-text">Questions</span></h2>
               <p className="fs-5 opacity-75 mb-4">Everything you need to know before partnering with us. Can't find your answer?</p>
               <a href="#contact" className="btn-neon">Talk to an Expert</a>
@@ -344,7 +338,7 @@ export default function HomePage() {
                   { q: 'Can you help my business rank on Google Maps in Kanpur?', a: 'Yes — this is one of our core specialisations. We\'ve placed dozens of Kanpur businesses at the top of Google Maps for their most valuable keywords through precise local SEO.' },
                   { q: 'How will I know if my campaigns are actually working?', a: 'Every client gets a dedicated account manager, weekly performance summaries, full access to a live reporting dashboard, and a detailed monthly report. We track leads, sales, calls, and revenue — not just clicks.' },
                 ].map((faq, i) => (
-                  <div className="accordion-item mb-3" key={i} style={{ background: 'rgba(255,255,255,0.02)', border: '1px solid rgba(0,243,255,0.2)', borderRadius: '12px', overflow: 'hidden' }}>
+                  <div className="accordion-item mb-3" key={i} style={{ background: 'var(--color-paper)', border: '1px solid var(--color-rule)', borderRadius: 'var(--radius-card)', overflow: 'hidden' }}>
                     <h2 className="accordion-header">
                       <button className="accordion-button collapsed bg-transparent text-white fw-bold" type="button" data-bs-toggle="collapse" data-bs-target={`#faq${i}`}>
                         {faq.q}
@@ -362,12 +356,12 @@ export default function HomePage() {
       </section>
 
       {/* Pre-Footer CTA */}
-      <section className="section-padding" style={{ background: 'linear-gradient(135deg, rgba(0,243,255,0.1), rgba(0,80,255,0.1))', borderTop: '1px solid rgba(0,243,255,0.2)', borderBottom: '1px solid rgba(0,243,255,0.2)' }}>
+      <section className="section-padding" style={{ background: 'var(--color-paper-2)', borderTop: '1px solid var(--color-rule)', borderBottom: '1px solid var(--color-rule)' }}>
         <div className="container text-center" data-aos="zoom-in">
           <h2 className="display-3 fw-bold mb-4">Ready to Become <br /><span className="neon-text">Impossible to Ignore?</span></h2>
           <p className="fs-5 opacity-75 mx-auto mb-5" style={{ maxWidth: '600px' }}>Book a free 30-minute strategy session. No sales pitch. Just an honest look at where you stand online — and a clear plan to get you ahead of your competition.</p>
           <div className="d-flex flex-wrap justify-content-center gap-3">
-            <a href="#contact" className="btn-neon">Get Your Free Audit →</a>
+            <a href="#contact" className="btn-neon">Get Your Free Audit</a>
             <a href="tel:+917348144937" className="btn-neon-outline"><i className="bi bi-telephone-fill me-2"></i>Call Us Now</a>
           </div>
         </div>
