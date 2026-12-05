@@ -17,8 +17,8 @@ export default function HomePage() {
       <section id="home" className="hero">
         <div className="container" data-aos="zoom-in">
           <h1 className="display-3 fw-bold mb-4">Digital Growth,<br /><span className="neon-text">Built to Convert.</span></h1>
-          <p className="lead mb-5 opacity-75 mx-auto">
-            SEO, paid media, and high-converting websites engineered in Kanpur to bring your business qualified leads and measurable revenue.
+          <p className="lead mb-5 opacity-75 mx-auto" style={{ maxWidth: '800px' }}>
+            At Zed Elevate Digital, we help businesses in Kanpur and across India dominate search rankings, attract quality leads, and turn digital traffic into real revenue. From laser-focused SEO to high-converting ad campaigns — we build strategies that actually work.
           </p>
 
           <div className="d-flex flex-wrap justify-content-center gap-4 mb-5">
