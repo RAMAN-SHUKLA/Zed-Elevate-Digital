@@ -10,7 +10,6 @@ import HomePage from './pages/HomePage';
 const AboutPage = lazy(() => import('./pages/AboutPage'));
 const BlogPage = lazy(() => import('./pages/BlogPage'));
 const ProjectsPage = lazy(() => import('./pages/ProjectsPage'));
-const PricingPage = lazy(() => import('./pages/PricingPage'));
 
 import SocialMediaPage from './pages/services/SocialMediaPage';
 import DesigningPage from './pages/services/DesigningPage';
@@ -69,7 +68,6 @@ function Layout() {
         <Route path="/about" element={<AboutPage />} />
         <Route path="/blog" element={<BlogPage />} />
         <Route path="/projects" element={<ProjectsPage />} />
-        <Route path="/pricing" element={<PricingPage />} />
 
         {/* Services */}
         <Route path="/services/social-media" element={<SocialMediaPage />} />
