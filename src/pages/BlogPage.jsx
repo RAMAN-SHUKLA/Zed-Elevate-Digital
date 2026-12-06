@@ -37,7 +37,7 @@ export default function BlogPage() {
               <div className="glass-card" style={{ background: 'linear-gradient(135deg, rgba(0,243,255,0.08), rgba(0,80,255,0.06))', border: '1px solid rgba(0,243,255,0.25)' }}>
                 <div className="row g-4 align-items-center">
                   <div className="col-lg-6">
-                    <img src="https://images.unsplash.com/photo-1562577309-4932fdd64cd1?auto=format&fit=crop&w=800" className="img-fluid rounded-3 border border-info" alt="Kanpur SEO Google Ranking" />
+                    <img src="/images/seo-growth.jpg" className="img-fluid rounded-3" alt="Kanpur SEO Google Ranking" />
                   </div>
                   <div className="col-lg-6">
                     <div className="mb-3">

@@ -19,9 +19,9 @@ export default function ProjectsPage() {
 
   useEffect(() => {
     // Force refresh defaults using a new key to avoid stale data
-    const stored = localStorage.getItem('zed_projects_v15');
+    const stored = localStorage.getItem('zed_projects_v18');
     if (!stored) {
-      localStorage.setItem('zed_projects_v15', JSON.stringify(DEFAULT_PROJECTS));
+      localStorage.setItem('zed_projects_v18', JSON.stringify(DEFAULT_PROJECTS));
       setProjects(DEFAULT_PROJECTS);
     } else {
       setProjects(JSON.parse(stored));
@@ -36,7 +36,7 @@ export default function ProjectsPage() {
 
   return (
     <>
-      <header className="section-padding text-center" style={{ background: 'radial-gradient(circle at center, rgba(0, 243, 255, 0.05) 0%, transparent 70%)' }}>
+      <header className="section-padding text-center">
         <div className="container" data-aos="fade-up">
           <h1 className="display-3 fw-bold mb-4">Our <span className="neon-text">Portfolio</span></h1>
           <p className="lead opacity-75 mx-auto mb-5" style={{ maxWidth: '800px' }}>A showcase of our recent digital transformations, from high-converting campaigns to premium brand identities.</p>
@@ -46,7 +46,7 @@ export default function ProjectsPage() {
                 key={cat}
                 className={`filter-btn ${filter === cat ? 'active' : ''}`}
                 onClick={() => setFilter(cat)}
-                style={{ background: 'transparent', border: 'none', color: filter === cat ? 'var(--neon-blue)' : 'rgba(255,255,255,0.6)', padding: '10px 25px', fontSize: '0.9rem', fontWeight: 600, position: 'relative', cursor: 'pointer' }}
+                style={{ background: 'transparent', border: 'none', color: filter === cat ? 'var(--color-ink)' : 'var(--color-muted)', padding: '10px 25px', fontSize: '0.9rem', fontWeight: 600, position: 'relative', cursor: 'pointer' }}
               >
                 {cat === 'all' ? 'All Works' : cat === 'web' ? 'Web Dev' : cat.charAt(0).toUpperCase() + cat.slice(1)}
               </button>
@@ -118,8 +118,7 @@ export default function ProjectsPage() {
           left: 25%;
           width: 50%;
           height: 2px;
-          background: var(--neon-blue);
-          box-shadow: 0 0 10px var(--neon-blue);
+          background: var(--color-ink);
         }
       `}</style>
     </>

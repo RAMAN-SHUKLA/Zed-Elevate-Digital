@@ -1,3 +1,4 @@
+import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import useAOS from '../hooks/useAOS';
 import SEO from '../components/SEO';
@@ -5,6 +6,41 @@ import RotatingTagline from '../components/RotatingTagline';
 
 export default function HomePage() {
   useAOS();
+  const [activeStep, setActiveStep] = useState(0);
+  const [highlightedService, setHighlightedService] = useState(null);
+
+  const processSteps = [
+    {
+      num: '01',
+      title: 'Free Audit & Discovery',
+      desc: 'We dig deep into your current digital presence, your competitors, and your market opportunity. No charge, no obligation — just honest insights.',
+      deliverable: 'Deliverable: 15-point SEO, ad account & website conversion audit within 48 hours.'
+    },
+    {
+      num: '02',
+      title: 'Custom Strategy Build',
+      desc: 'Using your audit findings, we craft a bespoke digital strategy with clear goals, timelines, budgets, and expected outcomes. No templates.',
+      deliverable: 'Deliverable: 90-day channel roadmap, keyword targets & projected ROI model.'
+    },
+    {
+      num: '03',
+      title: 'Execution & Optimisation',
+      desc: 'Our specialists execute across every channel, monitoring performance daily and making data-driven refinements to maximise your results.',
+      deliverable: 'Deliverable: Live campaigns, weekly creative/ad optimizations & A/B landing page tests.'
+    },
+    {
+      num: '04',
+      title: 'Report, Review & Scale',
+      desc: 'Monthly deep-dive reports, transparent ROI tracking, and quarterly strategy reviews to ensure we\'re always accelerating your growth.',
+      deliverable: 'Deliverable: Live ROI dashboard, monthly strategy call & winning-channel scaling.'
+    },
+  ];
+
+  const handleTriageClick = (serviceNum) => {
+    setHighlightedService(serviceNum);
+    const el = document.getElementById('services');
+    if (el) el.scrollIntoView({ behavior: 'smooth' });
+  };
 
   return (
     <>
@@ -16,26 +52,42 @@ export default function HomePage() {
       />
       {/* Hero */}
       <section id="home" className="hero">
-        <div className="container" data-aos="zoom-in">
-          <RotatingTagline />
-          <p className="lead mb-5 opacity-75 mx-auto" style={{ maxWidth: '800px' }}>
-            At Zed Elevate Digital, we help businesses in Kanpur and across India dominate search rankings, attract quality leads, and turn digital traffic into real revenue. From laser-focused SEO to high-converting ad campaigns — we build strategies that actually work.
-          </p>
+        <div className="container" data-aos="fade-up">
+          <div className="text-center mb-5">
+            <p className="hero-display-center">
+              ONE STOP FOR DIGITAL<br />
+              <span className="hero-blue">GROWTH</span> &amp; REAL REVENUE
+            </p>
+            <RotatingTagline compact />
+          </div>
 
-          <div className="d-flex flex-wrap justify-content-center gap-4 mb-5">
-            <div className="text-center px-3" style={{ borderRight: '1px solid rgba(255,255,255,0.2)' }}>
-              <h3 className="neon-text fw-bold mb-0">200+</h3>
-              <p className="small opacity-75 mb-0">Brands elevated across Kanpur & UP</p>
-            </div>
-            <div className="text-center px-3">
-              <h3 className="neon-text fw-bold mb-0">5×</h3>
-              <p className="small opacity-75 mb-0">Average ROI delivered for our clients</p>
+          <div className="text-center mx-auto pt-4" style={{ maxWidth: '760px', borderTop: '1px solid var(--color-rule)' }}>
+            <h1 className="hero-sub-title mx-auto">SEO, Paid Media &amp; Web Growth Agency in Kanpur</h1>
+            <p className="lead mb-4 opacity-75 mx-auto">
+              At Zed Elevate Digital, we help businesses in Kanpur and across India dominate search rankings, attract quality leads, and turn digital traffic into real revenue. From laser-focused SEO to high-converting ad campaigns — we build strategies that actually work.
+            </p>
+            <p className="small mb-4 mx-auto" style={{ fontFamily: 'var(--font-outlier)', color: 'var(--color-muted)' }}>200+ BRANDS · 5× AVERAGE ROI</p>
+            <div className="d-flex flex-wrap gap-3 justify-content-center align-items-center">
+              <a href="#portfolio" className="btn-neon">VIEW OUR WORK</a>
+              <a href="https://calendly.com/zedelevatedigital/30min" className="btn-neon-outline">
+                BOOK NOW <i className="bi bi-arrow-down"></i>
+              </a>
+              <a
+                href="https://wa.me/917348144937?text=Hi%20Zed%20Elevate%2C%20I%20want%20to%20claim%20my%20Free%20Social%20Media%20Audit."
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-decoration-none fw-semibold d-inline-flex align-items-center gap-2 ms-2"
+                style={{ color: 'var(--color-ink)' }}
+              >
+                <i className="bi bi-whatsapp text-success"></i> WhatsApp
+              </a>
             </div>
           </div>
 
-          <div className="d-flex flex-wrap justify-content-center gap-3">
-            <a href="#portfolio" className="btn-neon">VIEW OUR WORK</a>
-            <a href="https://calendly.com/zedelevatedigital/30min" className="btn-neon-outline">BOOK NOW</a>
+          <div className="triage-strip">
+            <button type="button" onClick={() => handleTriageClick('01')} className="triage-pill">SEO &amp; Google Ranking <i className="bi bi-arrow-right"></i></button>
+            <button type="button" onClick={() => handleTriageClick('02')} className="triage-pill">Paid Ads &amp; Lead Gen <i className="bi bi-arrow-right"></i></button>
+            <button type="button" onClick={() => handleTriageClick('03')} className="triage-pill">Social Media &amp; Branding <i className="bi bi-arrow-right"></i></button>
           </div>
         </div>
       </section>
@@ -65,73 +117,88 @@ export default function HomePage() {
               <div className="mt-4"><Link to="/about" className="btn-neon" style={{ padding: '10px 30px', fontSize: '0.9rem' }}>Learn More</Link></div>
             </div>
             <div className="col-lg-6">
-              <img src="https://images.unsplash.com/photo-1626785774573-4b799315345d?auto=format&fit=crop&w=800" className="img-fluid rounded-4 border border-info" alt="About Zed Elevate" />
+              <img src="/images/about-agency.jpg" className="img-fluid rounded-4" alt="About Zed Elevate" />
             </div>
           </div>
         </div>
       </section>
 
       {/* Stats */}
-      <section className="section-padding bg-black bg-opacity-25">
+      <section className="section-padding band-blue-tint">
         <div className="container">
-          <div className="row g-4 text-center">
-            {[
-              { value: '200+', label: 'Brands Elevated', desc: 'From local shops to large enterprises across Uttar Pradesh' },
-              { value: '98%', label: 'Client Retention', desc: 'Clients stay because results speak louder than promises' },
-              { value: '5×', label: 'Average ROI', desc: 'Measured across SEO, PPC and social media campaigns' },
-              { value: '#1', label: 'Local Rankings', desc: 'Consistently securing Page 1 & Map Pack rankings for clients' },
-            ].map((s, i) => (
-              <div className="col-lg-3 col-md-6" key={i} data-aos="zoom-in" data-aos-delay={i * 100}>
-                <div className="glass-card p-4 h-100">
-                  <h3 className="display-4 fw-bold neon-text mb-1">{s.value}</h3>
+          <div className="editorial-card-lg" data-aos="fade-up">
+            <div className="d-flex flex-wrap justify-content-between align-items-end gap-3">
+              <div>
+                <h2 className="display-5 mb-1">Results in <span className="neon-text">Numbers</span></h2>
+                <p className="mb-0 opacity-75">Measured across Kanpur and Uttar Pradesh.</p>
+              </div>
+              <a href="#contact" className="btn-neon">Get Your Free Audit</a>
+            </div>
+            <div className="editorial-divided-grid">
+              {[
+                { value: '200+', label: 'Brands Elevated', desc: 'From local shops to large enterprises across Uttar Pradesh' },
+                { value: '98%', label: 'Client Retention', desc: 'Clients stay because results speak louder than promises' },
+                { value: '5×', label: 'Average ROI', desc: 'Measured across SEO, PPC and social media campaigns' },
+                { value: '#1', label: 'Local Rankings', desc: 'Consistently securing Page 1 & Map Pack rankings for clients' },
+              ].map((s, i) => (
+                <div className="editorial-divided-cell" key={i}>
+                  <div className="editorial-step-num">{s.value}</div>
                   <h5 className="fw-bold mb-2">{s.label}</h5>
                   <p className="small opacity-75 mb-0">{s.desc}</p>
                 </div>
-              </div>
-            ))}
+              ))}
+            </div>
           </div>
         </div>
       </section>
 
       {/* Services */}
-      <section id="services" className="section-padding bg-black">
+      <section id="services" className="section-padding">
         <div className="container">
           <div className="text-center mb-5">
-            <h2 className="neon-text display-4 fw-bold">Everything You Need to Win Online</h2>
-            <p className="opacity-50 fs-5 mx-auto" style={{ maxWidth: '700px' }}>From building your search presence from the ground up to running campaigns that deliver leads overnight.</p>
+            <h2 className="display-4">Everything You Need to <span className="neon-text">Win Online</span></h2>
+            <p className="opacity-75 fs-5 mx-auto" style={{ maxWidth: '700px' }}>From building your search presence from the ground up to running campaigns that deliver leads overnight.</p>
           </div>
-          <div className="row g-4 justify-content-center">
+          <div className="bento-services-grid">
             {[
-              { title: 'Search Engine Optimisation (SEO)', sub: 'Rank on Page 1', img: '/1.jpg', color: 'blue', link: '/services/website-seo', tags: ['TECHNICAL SEO', 'ON-PAGE SEO', 'LINK BUILDING', 'LOCAL SEO'] },
-              { title: 'PPC & Google Ads', sub: 'Maximum ROI', img: '/3.jpg', color: 'orange', link: '/services/paid-ads', tags: ['GOOGLE ADS', 'META ADS', 'RETARGETING', 'DISPLAY ADS'] },
-              { title: 'Social Media Marketing', sub: 'Build Your Brand', img: '/4.jpg', color: 'purple', link: '/services/social-media', tags: ['INSTAGRAM', 'FACEBOOK', 'LINKEDIN', 'REELS & SHORTS'] },
-              { title: 'Content Marketing', sub: 'Content That Converts', img: '/5.jpg', color: 'green', link: '/services/branding', tags: ['BLOG WRITING', 'LANDING PAGES', 'VIDEO SCRIPTS', 'CASE STUDIES'] },
-              { title: 'Website Design & Development', sub: 'Your Digital Salesperson', img: '/2.jpg', color: 'blue', link: '/services/designing', tags: ['WORDPRESS', 'E-COMMERCE', 'CRO', 'SPEED OPTIMISATION'] },
-              { title: 'Local SEO & Google Business', sub: 'Dominate Near Me', img: 'https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?q=80&w=800&auto=format&fit=crop', color: 'orange', link: '/services/website-seo', tags: ['GOOGLE BUSINESS', 'MAP PACK', 'LOCAL CITATIONS', 'REVIEW STRATEGY'] },
+              { num: '01', icon: 'bi-search', title: 'Search Engine Optimisation (SEO)', sub: 'Rank on Page 1', link: '/services/website-seo', tags: ['TECHNICAL SEO', 'ON-PAGE SEO', 'LINK BUILDING', 'LOCAL SEO'] },
+              { num: '02', icon: 'bi-bullseye', title: 'PPC & Google Ads', sub: 'Maximum ROI', link: '/services/paid-ads', tags: ['GOOGLE ADS', 'META ADS', 'RETARGETING', 'DISPLAY ADS'] },
+              { num: '03', icon: 'bi-megaphone', title: 'Social Media Marketing', sub: 'Build Your Brand', link: '/services/social-media', tags: ['INSTAGRAM', 'FACEBOOK', 'LINKEDIN', 'REELS & SHORTS'] },
+              { num: '04', icon: 'bi-pen', title: 'Content Marketing', sub: 'Content That Converts', link: '/services/branding', tags: ['BLOG WRITING', 'LANDING PAGES', 'VIDEO SCRIPTS', 'CASE STUDIES'] },
+              { num: '05', icon: 'bi-laptop', title: 'Website Design & Development', sub: 'Your Digital Salesperson', link: '/services/designing', tags: ['WORDPRESS', 'E-COMMERCE', 'CRO', 'SPEED OPTIMISATION'] },
+              { num: '06', icon: 'bi-geo-alt', title: 'Local SEO & Google Business', sub: 'Dominate Near Me', link: '/services/website-seo', tags: ['GOOGLE BUSINESS', 'MAP PACK', 'LOCAL CITATIONS', 'REVIEW STRATEGY'] },
             ].map((s, i) => (
-              <div className="col-lg-4 col-md-6" key={i}>
-                <Link to={s.link} className="service-tile-link">
-                  <div className={`service-card-modern card-accent-${s.color}`}>
-                    <div className="service-card-inner">
-                      <div className="service-image-wrapper">
-                        <img src={s.img} alt={`${s.title} - ${s.sub}`} />
-                        <div className="btn-view"><i className="bi bi-arrow-right"></i></div>
-                      </div>
-                      <div className="service-content-modern">
-                        <span className="service-subtitle-modern">{s.sub}</span>
-                        <h3 className="service-title-modern">{s.title}</h3>
-                      </div>
-                    </div>
+              <Link
+                to={s.link}
+                className={`bento-card ${highlightedService === s.num ? 'bento-card--highlighted' : ''}`}
+                key={i}
+                onMouseEnter={() => setHighlightedService(null)}
+              >
+                <div>
+                  <div className="bento-card-top">
+                    <span className="bento-icon-circle"><i className={`bi ${s.icon}`}></i></span>
+                    <span className="bento-num">{s.num}</span>
                   </div>
-                </Link>
-              </div>
+                  <h3 className="bento-title">{s.title}</h3>
+                  <p className="bento-desc">{s.sub}</p>
+                  <div className="bento-tags">
+                    {s.tags.map((tag, tIdx) => (
+                      <span className="bento-tag" key={tIdx}>{tag}</span>
+                    ))}
+                  </div>
+                </div>
+                <div className="bento-card-bottom">
+                  <span className="bento-footer-label">Explore Service</span>
+                  <span className="bento-arrow"><i className="bi bi-arrow-right"></i></span>
+                </div>
+              </Link>
             ))}
           </div>
         </div>
       </section>
 
       {/* Projects */}
-      <section className="modern-projects-section" id="portfolio">
+      <section className="section-padding band-black" id="portfolio">
         <div className="projects-bg-hero"></div>
         <div className="container position-relative">
           <div className="section-header-modern text-center" data-aos="fade-up">
@@ -210,7 +277,7 @@ export default function HomePage() {
       </section>
 
       {/* Why Choose Us */}
-      <section className="section-padding bg-black bg-opacity-25">
+      <section className="section-padding band-black">
         <div className="container">
           <div className="text-center mb-5" data-aos="fade-up">
             <h2 className="display-4 fw-bold">Kanpur Has Many Agencies.<br /><span className="neon-text">Here's Why Businesses Choose Us.</span></h2>
@@ -294,41 +361,52 @@ export default function HomePage() {
       </section>
 
       {/* Process */}
-      <section className="section-padding">
+      <section className="section-padding band-blue-tint">
         <div className="container">
-          <div className="text-center mb-5" data-aos="fade-up">
-            <h2 className="display-4 fw-bold">From First Call to <span className="neon-text">First Result</span></h2>
-            <p className="opacity-50 fs-5">A clear, proven process that eliminates guesswork and gets you growing faster.</p>
-          </div>
-          <div className="row g-4">
-            {[
-              { num: '01', title: 'Free Audit & Discovery', desc: 'We dig deep into your current digital presence, your competitors, and your market opportunity. No charge, no obligation — just honest insights.' },
-              { num: '02', title: 'Custom Strategy Build', desc: 'Using your audit findings, we craft a bespoke digital strategy with clear goals, timelines, budgets, and expected outcomes. No templates.' },
-              { num: '03', title: 'Execution & Optimisation', desc: 'Our specialists execute across every channel, monitoring performance daily and making data-driven refinements to maximise your results.' },
-              { num: '04', title: 'Report, Review & Scale', desc: 'Monthly deep-dive reports, transparent ROI tracking, and quarterly strategy reviews to ensure we\'re always accelerating your growth.' },
-            ].map((step, i) => (
-              <div className="col-lg-3 col-md-6" key={i} data-aos="fade-up" data-aos-delay={i * 100}>
-                <div className="glass-card h-100 text-center">
-                  <div className="display-1 fw-bold opacity-50 mb-3 num" style={{ color: 'var(--color-accent)' }}>{step.num}</div>
-                  <h4 className="neon-text">{step.title}</h4>
-                  <p className="small opacity-75 mb-0">{step.desc}</p>
-                </div>
+          <div className="editorial-card-lg" data-aos="fade-up">
+            <div className="d-flex flex-wrap justify-content-between align-items-end gap-3">
+              <div>
+                <h2 className="display-5 mb-2">From First Call to <span className="neon-text">First Result</span></h2>
+                <p className="opacity-75 mb-0">A clear, proven process that eliminates guesswork and gets you growing faster.</p>
               </div>
-            ))}
+              <a href="#contact" className="btn-neon">Request a callback <i className="bi bi-arrow-down"></i></a>
+            </div>
+            <div className="editorial-divided-grid">
+              {processSteps.map((step, i) => (
+                <button
+                  type="button"
+                  className={`editorial-divided-cell editorial-step-btn text-start ${activeStep === i ? 'is-active' : ''}`}
+                  key={i}
+                  onClick={() => setActiveStep(i)}
+                >
+                  <div className="editorial-step-num">{step.num}</div>
+                  <h5 className="fw-bold mb-2">{step.title}</h5>
+                  <p className="small opacity-75 mb-0">{step.desc}</p>
+                </button>
+              ))}
+            </div>
+            <div className="process-live-bar mt-4">
+              <span className="process-live-dot" aria-hidden="true"></span>
+              <span className="small fw-semibold">{processSteps[activeStep].deliverable}</span>
+            </div>
           </div>
         </div>
       </section>
 
       {/* FAQ */}
-      <section className="section-padding bg-black bg-opacity-25" id="faq">
+      <section className="section-padding" id="faq">
         <div className="container">
           <div className="row align-items-start g-5">
-            <div className="col-lg-5" data-aos="fade-right">
-              <h2 className="display-4 fw-bold mb-4">Common <span className="neon-text">Questions</span></h2>
+            <div className="col-lg-5" data-aos="fade-up">
+              <h2 className="display-4 mb-4">Common <span className="neon-text">Questions</span></h2>
               <p className="fs-5 opacity-75 mb-4">Everything you need to know before partnering with us. Can't find your answer?</p>
-              <a href="#contact" className="btn-neon">Talk to an Expert</a>
+              <div className="faq-callout-sand">
+                <h4 className="mb-2" style={{ fontFamily: 'var(--font-display)', fontSize: '1.5rem' }}>Not sure what to ask first?</h4>
+                <p className="small opacity-75 mb-3">Book a quick 30-minute call and we'll audit your website and ads live.</p>
+                <a href="#contact" className="btn-neon-outline">Talk to an Expert</a>
+              </div>
             </div>
-            <div className="col-lg-7" data-aos="fade-left">
+            <div className="col-lg-7" data-aos="fade-up" data-aos-delay="100">
               <div className="accordion" id="faqAccordion">
                 {[
                   { q: 'What digital marketing services does Zed Elevate offer in Kanpur?', a: 'Zed Elevate Digital offers a complete suite of services including SEO, PPC advertising (Google Ads & Meta Ads), social media marketing and management, content marketing and copywriting, website design and development, and local SEO / Google Business Profile optimisation — all tailored for businesses in Kanpur and across Uttar Pradesh.' },
@@ -339,14 +417,14 @@ export default function HomePage() {
                   { q: 'Can you help my business rank on Google Maps in Kanpur?', a: 'Yes — this is one of our core specialisations. We\'ve placed dozens of Kanpur businesses at the top of Google Maps for their most valuable keywords through precise local SEO.' },
                   { q: 'How will I know if my campaigns are actually working?', a: 'Every client gets a dedicated account manager, weekly performance summaries, full access to a live reporting dashboard, and a detailed monthly report. We track leads, sales, calls, and revenue — not just clicks.' },
                 ].map((faq, i) => (
-                  <div className="accordion-item mb-3" key={i} style={{ background: 'var(--color-paper)', border: '1px solid var(--color-rule)', borderRadius: 'var(--radius-card)', overflow: 'hidden' }}>
+                  <div className="accordion-item faq-item-white mb-3" key={i}>
                     <h2 className="accordion-header">
-                      <button className="accordion-button collapsed bg-transparent text-white fw-bold" type="button" data-bs-toggle="collapse" data-bs-target={`#faq${i}`}>
+                      <button className="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target={`#faq${i}`}>
                         {faq.q}
                       </button>
                     </h2>
                     <div id={`faq${i}`} className="accordion-collapse collapse" data-bs-parent="#faqAccordion">
-                      <div className="accordion-body opacity-75">{faq.a}</div>
+                      <div className="accordion-body">{faq.a}</div>
                     </div>
                   </div>
                 ))}
@@ -357,7 +435,7 @@ export default function HomePage() {
       </section>
 
       {/* Pre-Footer CTA */}
-      <section className="section-padding" style={{ background: 'var(--color-paper-2)', borderTop: '1px solid var(--color-rule)', borderBottom: '1px solid var(--color-rule)' }}>
+      <section className="section-padding band-blue-solid">
         <div className="container text-center" data-aos="zoom-in">
           <h2 className="display-3 fw-bold mb-4">Ready to Become <br /><span className="neon-text">Impossible to Ignore?</span></h2>
           <p className="fs-5 opacity-75 mx-auto mb-5" style={{ maxWidth: '600px' }}>Book a free 30-minute strategy session. No sales pitch. Just an honest look at where you stand online — and a clear plan to get you ahead of your competition.</p>
@@ -371,40 +449,57 @@ export default function HomePage() {
       {/* Contact */}
       <section id="contact" className="section-padding">
         <div className="container">
-          <div className="row g-5">
-            <div className="col-lg-5" data-aos="fade-right">
-              <h1 className="display-3 fw-bold neon-text mb-4">Let's Connect</h1>
-              <div className="d-flex align-items-center mb-4">
-                <div className="contact-info-circle me-3"><i className="bi bi-envelope-at"></i></div>
-                <div>
-                  <p className="mb-0 small opacity-50">Email Us</p>
-                  <p className="mb-0 fw-bold fs-5">zedelevatedigital@gmail.com</p>
+          <div className="contact-dark-shell">
+            <div className="row g-4 align-items-stretch">
+              <div className="col-lg-7" data-aos="fade-up">
+                <div className="contact-booking-card">
+                  <iframe
+                    src="https://calendly.com/zedelevatedigital/30min?hide_gdpr_banner=1&amp;hide_event_type_details=1&amp;primary_color=00f3ff&amp;text_color=ffffff&amp;background_color=0a0b10"
+                    width="100%"
+                    height="100%"
+                    frameBorder="0"
+                    title="Select a Date &amp; Time - Calendly"
+                    style={{ borderRadius: '16px', background: '#0a0b10', width: '100%', height: '100%', minHeight: '660px', display: 'block', border: 'none' }}
+                  ></iframe>
                 </div>
               </div>
-              <div className="d-flex align-items-center mb-5">
-                <div className="contact-info-circle me-3"><i className="bi bi-telephone"></i></div>
-                <div>
-                  <p className="mb-0 small opacity-50">Call Us</p>
-                  <p className="mb-0 fw-bold fs-5">+91 7348144937</p>
-                </div>
-              </div>
-              <div className="audit-box">
-                <h5 className="text-info fw-bold mb-2">Free Social Media Audit</h5>
-                <p className="small opacity-75 mb-3">Get a quick review of your profile and discover how to improve your growth.</p>
-                <a href="https://wa.me/+917348144937?text=Hi%20Zed%20Elevate%2C%20I%20want%20to%20claim%20my%20Free%20Social%20Media%20Audit." className="btn btn-sm btn-neon" style={{ fontSize: '0.8rem', textDecoration: 'none' }}>CLAIM FREE AUDIT</a>
-              </div>
-            </div>
 
-            <div className="col-lg-7" data-aos="fade-left">
-              <div className="bg-dark rounded-4 border border-secondary border-opacity-25 h-100 overflow-hidden">
-                <iframe
-                  src="https://calendly.com/zedelevatedigital/30min?hide_gdpr_banner=1&amp;hide_event_type_details=1&amp;primary_color=00f3ff&amp;text_color=ffffff&amp;background_color=0a0b10"
-                  width="100%"
-                  height="100%"
-                  frameBorder="0"
-                  title="Select a Date &amp; Time - Calendly"
-                  style={{ borderRadius: '1.25rem', background: 'rgb(5, 5, 5)', width: '100%', height: '100%', minHeight: '700px', display: 'block', border: 'none', filter: 'brightness(0.85) saturate(1.1)' }}
-                ></iframe>
+              <div className="col-lg-5 d-flex flex-column justify-content-between p-3 p-md-4" data-aos="fade-up" data-aos-delay="100">
+                <div>
+                  <h2 className="display-4 mb-3">Let's Connect</h2>
+                  <p className="mb-4" style={{ color: 'rgba(255, 255, 255, 0.72)' }}>
+                    Book a free 30-minute strategy session or reach out directly. No sales pitch—just a clear plan to grow your business.
+                  </p>
+
+                  <div className="d-flex flex-wrap gap-2 mb-5">
+                    <a href="tel:+917348144937" className="contact-dark-pill">
+                      <i className="bi bi-telephone-fill"></i> Call +91 7348144937
+                    </a>
+                    <a
+                      href="https://wa.me/917348144937?text=Hi%20Zed%20Elevate%2C%20I%20want%20to%20claim%20my%20Free%20Social%20Media%20Audit."
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="contact-dark-pill"
+                    >
+                      <i className="bi bi-whatsapp text-success"></i> WhatsApp
+                    </a>
+                  </div>
+
+                  <div className="mb-4">
+                    <p className="mb-1 small" style={{ color: 'rgba(255, 255, 255, 0.56)' }}>Email Us</p>
+                    <p className="mb-0 fw-bold fs-5" style={{ color: '#ffffff' }}>zedelevatedigital@gmail.com</p>
+                  </div>
+                  <div className="mb-4">
+                    <p className="mb-1 small" style={{ color: 'rgba(255, 255, 255, 0.56)' }}>Call Us</p>
+                    <p className="mb-0 fw-bold fs-5" style={{ color: '#ffffff' }}>+91 7348144937</p>
+                  </div>
+                </div>
+
+                <div className="p-4 rounded-4" style={{ background: 'rgba(255, 255, 255, 0.06)', border: '1px solid rgba(255, 255, 255, 0.14)' }}>
+                  <h5 className="fw-bold mb-2">Free Social Media Audit</h5>
+                  <p className="small mb-3" style={{ color: 'rgba(255, 255, 255, 0.72)' }}>Get a quick review of your profile and discover how to improve your growth.</p>
+                  <a href="https://wa.me/+917348144937?text=Hi%20Zed%20Elevate%2C%20I%20want%20to%20claim%20my%20Free%20Social%20Media%20Audit." className="contact-dark-pill">CLAIM FREE AUDIT</a>
+                </div>
               </div>
             </div>
           </div>

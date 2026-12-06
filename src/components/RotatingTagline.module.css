@@ -4,17 +4,25 @@
  */
 
 .card {
-  --bg-color: var(--color-paper-2, #111);
-  background-color: color-mix(in oklab, var(--bg-color) 82%, transparent);
-  backdrop-filter: blur(20px) saturate(160%);
-  -webkit-backdrop-filter: blur(20px) saturate(160%);
-  border: var(--rule-hair, 1px) solid var(--color-rule, rgba(255, 255, 255, 0.12));
+  --bg-color: var(--color-paper-2, #ffffff);
+  background-color: var(--bg-color);
+  border: 1px solid var(--color-rule, rgba(10, 10, 11, 0.08));
   box-shadow: var(--shadow-card);
   padding: 0.75rem 1.75rem;
-  border-radius: 1.25rem;
+  border-radius: 999px;
   display: inline-block;
   max-width: 100%;
   margin-bottom: 1.5rem;
+}
+
+.cardCompact {
+  padding: 0.45rem 1.15rem;
+  margin-bottom: 0;
+}
+
+.cardCompact .loader {
+  font-size: clamp(1.05rem, 1.4vw, 1.35rem);
+  padding: 2px 4px;
 }
 
 .loader {
@@ -29,7 +37,7 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
   gap: 0 0.28em;
   border-radius: 8px;
 }
@@ -65,7 +73,8 @@
   display: block;
   height: 1.25em;
   line-height: 1.25em;
-  color: var(--color-accent, #956afa);
+  color: var(--color-accent-2, #0e7490);
+  font-style: italic;
   white-space: nowrap;
   animation: spin_4991 5s infinite;
 }
@@ -116,22 +125,25 @@
 
 @media (max-width: 576px) {
   .card {
-    width: 100%;
-    padding: 0.65rem 1rem;
+    width: auto;
+    max-width: 100%;
+    padding: 0.5rem 0.9rem;
   }
 
-  .loader {
-    font-size: clamp(1.3rem, 5.2vw, 1.65rem);
-    flex-direction: column;
-    gap: 0.1em;
+  .loader,
+  .cardCompact .loader {
+    font-size: clamp(0.92rem, 4.1vw, 1.25rem);
+    flex-direction: row;
+    flex-wrap: nowrap;
+    gap: 0 0.25em;
   }
 
   .prefix {
-    white-space: normal;
-    text-align: center;
+    white-space: nowrap;
+    text-align: left;
   }
 
   .words {
-    text-align: center;
+    text-align: left;
   }
 }

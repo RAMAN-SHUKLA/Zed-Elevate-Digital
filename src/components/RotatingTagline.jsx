@@ -9,9 +9,10 @@ const DEFAULT_WORDS = ['Convert.', 'Rank.', 'Scale.', 'Perform.', 'Convert.'];
 export default function RotatingTagline({
   prefix = 'Digital Growth, Built to',
   words = DEFAULT_WORDS,
+  compact = false,
 }) {
   return (
-    <div className={styles.card}>
+    <div className={`${styles.card} ${compact ? styles.cardCompact : ''}`}>
       <h1 className={styles.loader}>
         <span className={styles.prefix}>{prefix}</span>
         <span className={styles.words} aria-live="polite">

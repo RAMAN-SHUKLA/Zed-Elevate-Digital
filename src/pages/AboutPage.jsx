@@ -26,7 +26,7 @@ export default function AboutPage() {
         <div className="container">
           <div className="row g-5 align-items-center">
             <div className="col-lg-6" data-aos="fade-up">
-              <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800" className="img-fluid rounded-4 border border-info" alt="Team Work" />
+              <img src="/images/team-mission.jpg" className="img-fluid rounded-4" alt="Team Work" />
             </div>
             <div className="col-lg-6" data-aos="fade-up" data-aos-delay="100">
               <h2 className="neon-text mb-4">A local team with a national mindset.</h2>

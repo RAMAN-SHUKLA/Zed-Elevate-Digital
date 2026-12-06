@@ -2,16 +2,18 @@ import { Link } from 'react-router-dom';
 
 export default function Footer() {
   return (
-    <footer className="bg-black">
+    <footer>
       <div className="container">
-        <div className="row g-4 mb-5">
-          <div className="col-lg-4">
-            <img src="/LOGO.png" alt="Logo" style={{ height: '72px', width: 'auto' }} className="mb-4" />
-            <p className="small opacity-50 text-start">
-              Zed Elevate Digital is a leading <strong>online marketing agency in Kanpur</strong>. We offer premium digital marketing services in Kanpur, Uttar Pradesh, to elevate your brand globally.
-            </p>
-
-          </div>
+        <div className="footer-card-lg">
+          <div className="row g-4 mb-5">
+            <div className="col-lg-4">
+              <div className="footer-logo-wrap">
+                <img src="/LOGO.png" alt="Logo" />
+              </div>
+              <p className="small opacity-75 text-start">
+                Zed Elevate Digital is a leading <strong>online marketing agency in Kanpur</strong>. We offer premium digital marketing services in Kanpur, Uttar Pradesh, to elevate your brand globally.
+              </p>
+            </div>
           <div className="col-lg-2">
             <h5 className="mb-4 text-start">Quick Links</h5>
             <ul className="footer-links text-start">
@@ -42,8 +44,9 @@ export default function Footer() {
             </div>
           </div>
         </div>
-        <div className="text-center pt-4 border-top border-secondary border-opacity-25">
-          <p className="mb-0 opacity-50 small">&copy; {new Date().getFullYear()} Zed Elevate Digital. All Rights Reserved.</p>
+          <div className="text-center pt-4 border-top border-secondary border-opacity-25">
+            <p className="mb-0 opacity-75 small">&copy; {new Date().getFullYear()} Zed Elevate Digital. All Rights Reserved.</p>
+          </div>
         </div>
       </div>
     </footer>

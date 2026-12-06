@@ -7,16 +7,18 @@
   --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --ease-in: cubic-bezier(0.7, 0, 0.84, 0); --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
   --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 420ms;
   --color-error: oklch(72% 0.15 27); --color-success: oklch(76% 0.13 150);
-  --container: 1440px; --gutter: 64px; --gap-columns: 32px; --section-gap-s: 120px; --section-gap: 144px; --section-gap-l: 176px;
+  --container: 1440px; --gutter: 64px; --gap-columns: 32px; --section-gap-s: 100px; --section-gap: 132px; --section-gap-l: 160px;
   --z-base: 1; --z-raised: 10; --z-dropdown: 100; --z-sticky: 200; --z-sticky-nav: 300; --z-modal: 400; --z-toast: 500; --z-tooltip: 600;
   --color-paper: oklch(13% 0.012 245); --color-paper-2: oklch(18% 0.014 245); --color-paper-3: oklch(23% 0.016 245);
+  --color-sand: oklch(20% 0.016 245);
   --color-ink: oklch(97% 0.004 240); --color-ink-2: oklch(84% 0.01 240); --color-muted: oklch(68% 0.014 240);
   --color-rule: oklch(100% 0 0 / 0.11); --color-rule-2: oklch(100% 0 0 / 0.2); --rule-blueprint: oklch(96% 0.008 220 / 0.05);
-  --color-accent: oklch(84% 0.14 198); --color-accent-2: oklch(76% 0.12 215); --color-accent-ink: oklch(13% 0.02 230);
+  --color-dark-surface: oklch(10% 0.012 245); --color-dark-ink: oklch(97% 0.004 240);
+  --color-accent: oklch(84% 0.14 198); --color-accent-2: oklch(84% 0.14 198); --color-accent-ink: oklch(13% 0.02 230);
   --color-live: oklch(80% 0.13 155); --color-focus: oklch(84% 0.14 198);
   --font-display: "Instrument Serif", ui-serif, Georgia, serif; --font-body: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Geist", ui-sans-serif, system-ui, sans-serif;
   --font-outlier: "SF Mono", "Geist Mono", ui-monospace, monospace;
-  --radius-card: 16px; --radius-pill: 999px; --rule-hair: 1px;
+  --radius-card: 16px; --radius-card-lg: 24px; --radius-sm: 12px; --radius-pill: 999px; --rule-hair: 1px;
   --shadow-card: 0 20px 50px -18px oklch(0% 0 0 / 0.65), inset 0 1px 0 oklch(100% 0 0 / 0.08);
   --tracking-display: -0.015em; --display-weight: 400;
 }
