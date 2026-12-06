@@ -310,13 +310,16 @@ footer img {
   transform: translateY(1px);
 }
 
-/* --- HERO SECTION (Centered Editorial Display Title + 2-Col Bottom Row) --- */
+/* --- HERO SECTION (Centered Editorial Display Title + Dark Studio Background) --- */
 .hero {
+  position: relative;
   display: block;
   text-align: left;
   padding-block: var(--space-xl) var(--space-xl);
   padding-inline: var(--space-md);
-  background: var(--color-paper);
+  background:
+    linear-gradient(to bottom, color-mix(in oklab, var(--color-paper) 42%, transparent) 0%, color-mix(in oklab, var(--color-paper) 78%, transparent) 100%),
+    url("/images/hero-bg.jpg") center / cover no-repeat;
   border-bottom: var(--rule-hair) solid var(--color-rule);
 }
 
@@ -1615,6 +1618,9 @@ footer {
   .hero {
     min-height: auto;
     padding-block: var(--space-xl);
+    background:
+      linear-gradient(to bottom, color-mix(in oklab, var(--color-paper) 34%, transparent) 0%, color-mix(in oklab, var(--color-paper) 72%, transparent) 100%),
+      url("/images/hero-bg.jpg") 62% center / cover no-repeat;
   }
 
   .bento-services-grid,

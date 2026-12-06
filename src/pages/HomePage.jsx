@@ -72,15 +72,6 @@ export default function HomePage() {
               <a href="https://calendly.com/zedelevatedigital/30min" className="btn-neon-outline">
                 BOOK NOW <i className="bi bi-arrow-down"></i>
               </a>
-              <a
-                href="https://wa.me/917348144937?text=Hi%20Zed%20Elevate%2C%20I%20want%20to%20claim%20my%20Free%20Social%20Media%20Audit."
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-decoration-none fw-semibold d-inline-flex align-items-center gap-2 ms-2"
-                style={{ color: 'var(--color-ink)' }}
-              >
-                <i className="bi bi-whatsapp text-success"></i> WhatsApp
-              </a>
             </div>
           </div>
 
@@ -474,14 +465,6 @@ export default function HomePage() {
                   <div className="d-flex flex-wrap gap-2 mb-5">
                     <a href="tel:+917348144937" className="contact-dark-pill">
                       <i className="bi bi-telephone-fill"></i> Call +91 7348144937
-                    </a>
-                    <a
-                      href="https://wa.me/917348144937?text=Hi%20Zed%20Elevate%2C%20I%20want%20to%20claim%20my%20Free%20Social%20Media%20Audit."
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="contact-dark-pill"
-                    >
-                      <i className="bi bi-whatsapp text-success"></i> WhatsApp
                     </a>
                   </div>
 
