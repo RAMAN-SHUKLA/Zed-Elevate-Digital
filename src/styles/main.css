@@ -324,12 +324,12 @@ footer img {
 }
 
 .hero-display-center {
-  font-family: var(--font-display);
-  font-size: clamp(2rem, 4.8vw, 4.75rem);
-  font-weight: 400;
-  line-height: 0.98;
-  letter-spacing: -0.025em;
-  text-transform: uppercase;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "SF Pro Display", sans-serif;
+  font-size: clamp(1.9rem, 4.5vw, 4.25rem);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  text-transform: none;
   text-align: center;
   color: var(--color-ink);
   max-width: none;

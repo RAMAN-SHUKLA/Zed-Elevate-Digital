@@ -55,8 +55,8 @@ export default function HomePage() {
         <div className="container" data-aos="fade-up">
           <div className="text-center mb-5">
             <p className="hero-display-center">
-              ONE STOP FOR DIGITAL<br />
-              <span className="hero-blue">GROWTH</span> &amp; REAL REVENUE
+              One Stop for Digital<br />
+              <span className="hero-blue">Growth</span> &amp; Real Revenue
             </p>
             <RotatingTagline compact />
           </div>
